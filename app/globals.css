@@ -1,0 +1,203 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+/* EstiMate Brand - Neubau/Contemporary Utilitarianism Style
+   Primary Blue: #3366CC (Postmates-style blue)
+   Dark: #1A1A2E (Almost black)
+   Light: #FFFFFF
+   Grid accent: rgba(255,255,255,0.1)
+*/
+
+:root {
+  --background: #3366CC;
+  --foreground: #FFFFFF;
+  --card: #2952A3;
+  --card-foreground: #FFFFFF;
+  --popover: #2952A3;
+  --popover-foreground: #FFFFFF;
+  --primary: #FFFFFF;
+  --primary-foreground: #3366CC;
+  --secondary: #4477DD;
+  --secondary-foreground: #FFFFFF;
+  --muted: #2952A3;
+  --muted-foreground: rgba(255,255,255,0.7);
+  --accent: #FFFFFF;
+  --accent-foreground: #3366CC;
+  --destructive: #6366F1;
+  --destructive-foreground: #FFFFFF;
+  --border: rgba(255,255,255,0.2);
+  --input: rgba(255,255,255,0.2);
+  --ring: #FFFFFF;
+  --chart-1: #FFFFFF;
+  --chart-2: #C2DDF4;
+  --chart-3: #4477DD;
+  --chart-4: #2952A3;
+  --chart-5: #1A3D7A;
+  --radius: 0;
+  --sidebar: #2952A3;
+  --sidebar-foreground: #FFFFFF;
+  --sidebar-primary: #FFFFFF;
+  --sidebar-primary-foreground: #3366CC;
+  --sidebar-accent: #4477DD;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: rgba(255,255,255,0.2);
+  --sidebar-ring: #FFFFFF;
+  
+  /* Custom EstiMate tokens */
+  --success: #14B8A6;
+  --success-foreground: #FFFFFF;
+  --warning: #818CF8;
+  --warning-foreground: #FFFFFF;
+  --danger: #A5B4FC;
+  --danger-foreground: #1A1A2E;
+  --brand-blue: #3366CC;
+  --brand-dark: #1A1A2E;
+  --brand-light: #FFFFFF;
+  --grid-line: rgba(255,255,255,0.1);
+}
+
+.dark {
+  --background: #111841;
+  --foreground: #F8FAFC;
+  --card: #243575;
+  --card-foreground: #F8FAFC;
+  --popover: #243575;
+  --popover-foreground: #F8FAFC;
+  --primary: #C2DDF4;
+  --primary-foreground: #111841;
+  --secondary: #4866AF;
+  --secondary-foreground: #F8FAFC;
+  --muted: #243575;
+  --muted-foreground: #799CCB;
+  --accent: #60A5FA;
+  --accent-foreground: #111841;
+  --destructive: #6366F1;
+  --destructive-foreground: #FFFFFF;
+  --border: #4866AF;
+  --input: #4866AF;
+  --ring: #799CCB;
+  --chart-1: #C2DDF4;
+  --chart-2: #799CCB;
+  --chart-3: #4866AF;
+  --chart-4: #60A5FA;
+  --chart-5: #F8FAFC;
+  --sidebar: #243575;
+  --sidebar-foreground: #F8FAFC;
+  --sidebar-primary: #C2DDF4;
+  --sidebar-primary-foreground: #111841;
+  --sidebar-accent: #4866AF;
+  --sidebar-accent-foreground: #F8FAFC;
+  --sidebar-border: #4866AF;
+  --sidebar-ring: #799CCB;
+}
+
+@theme inline {
+  --font-sans: 'Inter', 'Inter Fallback', sans-serif;
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback', monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  
+  /* Custom color tokens */
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-danger: var(--danger);
+  --color-danger-foreground: var(--danger-foreground);
+  --color-brand-blue: var(--brand-blue);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-light: var(--brand-light);
+  --color-grid-line: var(--grid-line);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom utility classes for EstiMate - Neubau Style */
+@layer utilities {
+  .border-thick {
+    border-width: 2px;
+  }
+  
+  .budget-safe {
+    @apply bg-success text-success-foreground;
+  }
+  
+  .budget-warning {
+    @apply bg-warning text-warning-foreground;
+  }
+  
+  .budget-danger {
+    @apply bg-danger text-danger-foreground;
+  }
+  
+  /* Grid background pattern */
+  .grid-pattern {
+    background-image: 
+      linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  
+  /* Typography specimens */
+  .text-display {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 0.9;
+  }
+  
+  .text-label {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  
+  .text-mono-sm {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.02em;
+  }
+}
